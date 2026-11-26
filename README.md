@@ -49,8 +49,4 @@ WhisperMe는 OpenAI API를 활용한 AI 대화 서비스입니다.
 
 ## 배포 주소
 
-Frontend
-http://43.203.123.217:5173
-
-Backend
-http://43.203.123.217:8083
+https://whisper.jkyungsoo.com
